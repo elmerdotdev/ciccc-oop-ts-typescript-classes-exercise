@@ -1,5 +1,5 @@
 /**
- * Exercise 3: Singleton Counter
+ * Exercise 3: Singleton
  *
  * Instructions:
  * - Create a singleton class `Counter`
